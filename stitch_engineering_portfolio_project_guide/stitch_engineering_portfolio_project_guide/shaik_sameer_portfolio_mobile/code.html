@@ -1,0 +1,546 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaik Sameer — Mobile Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#763A00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9A4D00',
+        'light-on-primary-container': '#FFD6BC',
+        'light-secondary': '#37675A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B7EAD9',
+        'light-on-secondary-container': '#1E4F42',
+        'light-tertiary': '#004D81',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0065A8',
+        'light-on-tertiary-container': '#C9E0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#221A14',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E7D7CE',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FCEBE1',
+        'light-surface-container-high': '#F6E5DC',
+        'light-surface-container-highest': '#F0DFD6',
+        'light-on-surface': '#221A14',
+        'light-surface-variant': '#F7DECE',
+        'light-on-surface-variant': '#544338',
+        'light-outline': '#877366',
+        'light-outline-variant': '#DAC2B3',
+        'light-inverse-surface': '#382E28',
+        'light-inverse-on-surface': '#FFEDE4',
+        'light-inverse-primary': '#FFB784',
+        'dark-primary': '#FFB784',
+        'dark-on-primary': '#4F2500',
+        'dark-primary-container': '#9A4D00',
+        'dark-on-primary-container': '#FFD6BC',
+        'dark-secondary': '#9FD1C0',
+        'dark-on-secondary': '#00382C',
+        'dark-secondary-container': '#1E4F42',
+        'dark-on-secondary-container': '#8EBFAF',
+        'dark-tertiary': '#9DCAFF',
+        'dark-on-tertiary': '#003257',
+        'dark-tertiary-container': '#0065A8',
+        'dark-on-tertiary-container': '#C9E0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A120D',
+        'dark-on-background': '#F0DFD6',
+        'dark-surface': '#1A120D',
+        'dark-surface-dim': '#1A120D',
+        'dark-surface-bright': '#413731',
+        'dark-surface-container-lowest': '#140D08',
+        'dark-surface-container-low': '#221A14',
+        'dark-surface-container': '#261E18',
+        'dark-surface-container-high': '#312822',
+        'dark-surface-container-highest': '#3D332D',
+        'dark-on-surface': '#F0DFD6',
+        'dark-surface-variant': '#544338',
+        'dark-on-surface-variant': '#DAC2B3',
+        'dark-outline': '#A28C7F',
+        'dark-outline-variant': '#544338',
+        'dark-inverse-surface': '#F0DFD6',
+        'dark-inverse-on-surface': '#382E28',
+        'dark-inverse-primary': '#954A00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center font-headline text-label-lg">S</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Shaik Sameer</span>
+        </a>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="copyEmail()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-lg">Contact</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Mobile Hero -->
+      <section aria-label="Introduction" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-20 h-20 rounded-xl overflow-hidden bg-light-surface-container-low border border-light-outline-variant shrink-0">
+            <img src="images/image_1.png" alt="Portrait of Shaik Sameer" class="w-full h-full object-cover object-top">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm w-fit">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm">Google &amp; Microsoft Team</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">B.TECH 2ND YEAR • GUNTUR</span>
+          </div>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">Solo builder crafting fast, practical software tools.</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">2nd-year B.Tech engineering student building solo projects in graph algorithms, personal finance utilities, and clean interfaces.</p>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="#projects" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">rocket_launch</span>
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#ai-copilot" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg">Ask AI</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Mobile Projects -->
+      <section id="projects" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">SELECTED WORK</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Featured Solo Projects</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true" onclick="filterProjects(&#39;all&#39;)" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span data-design-text-token="label-sm">All (3)</span>
+          </button>
+          <button type="button" data-filter="algorithms" aria-pressed="false" onclick="filterProjects(&#39;algorithms&#39;)" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">Algorithms</span>
+          </button>
+          <button type="button" data-filter="productivity" aria-pressed="false" onclick="filterProjects(&#39;productivity&#39;)" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">Productivity</span>
+          </button>
+          <button type="button" data-filter="utilities" aria-pressed="false" onclick="filterProjects(&#39;utilities&#39;)" class="filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+            <span data-design-text-token="label-sm">Utilities</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-category="algorithms" class="project-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+            <div class="rounded-md overflow-hidden bg-light-surface-container-low aspect-video">
+              <img src="images/image_2.png" alt="Shortest Path Navigator" class="w-full h-full object-cover">
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">ALGORITHMS • VISUALIZER</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Shortest Path Navigator</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Interactive Dijkstra &amp; A* route-finding visualizer on weighted grids with live traversal metrics.</p>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dijkstra • A*</span>
+              <button type="button" onclick="openModal(&#39;path&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-body text-label-lg">
+                <span data-design-text-token="label-lg">Inspect</span>
+              </button>
+            </div>
+          </article>
+
+          <article data-category="productivity" class="project-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+            <div class="rounded-md overflow-hidden bg-light-surface-container-low aspect-video">
+              <img src="images/image_3.png" alt="Expense Tracker" class="w-full h-full object-cover">
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">PRODUCTIVITY • FINANCE</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Expense Tracker</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Local-first daily spend logger with category budgets and monthly trend summaries.</p>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Local Storage</span>
+              <button type="button" onclick="openModal(&#39;expense&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-body text-label-lg">
+                <span data-design-text-token="label-lg">Inspect</span>
+              </button>
+            </div>
+          </article>
+
+          <article data-category="utilities" class="project-card bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-sm">
+            <div class="rounded-md overflow-hidden bg-light-surface-container-low aspect-video">
+              <img src="images/image_4.png" alt="Anything Converter" class="w-full h-full object-cover">
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">UTILITIES • CONVERSION</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Anything Converter</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instant converter for units, currencies, number bases, and structured text formats.</p>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Units • Formats</span>
+              <button type="button" onclick="openModal(&#39;converter&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-body text-label-lg">
+                <span data-design-text-token="label-lg">Inspect</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile AI Portfolio Copilot -->
+      <section id="ai-copilot" aria-labelledby="ai-heading" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-secondary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+            AI PORTFOLIO COPILOT
+          </span>
+          <h2 id="ai-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Ask AI About Sameer</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" onclick="askCopilot(&#39;summary&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            SDE Intern Fit
+          </button>
+          <button type="button" onclick="askCopilot(&#39;path&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            Shortest Path
+          </button>
+          <button type="button" onclick="askCopilot(&#39;ai&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            AI Workflow
+          </button>
+          <button type="button" onclick="askCopilot(&#39;invite&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+            Draft Invite
+          </button>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span id="ai-prompt-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">COPILOT BRIEF • READY</span>
+          <p id="ai-response" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+            Shaik Sameer is a 2nd-year B.Tech student and Google &amp; Microsoft team member who ships solo tools—Shortest Path Navigator, Expense Tracker, and Anything Converter.
+          </p>
+          <button type="button" onclick="draftMailFromAI()" class="w-fit inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">forward_to_inbox</span>
+            <span data-design-text-token="label-sm">Send to Mail Box</span>
+          </button>
+        </div>
+
+        <form onsubmit="askCustomCopilot(event)" class="flex items-center gap-gutter-xs">
+          <input id="ai-custom-input" type="text" aria-label="Ask AI about Shaik Sameer" placeholder="Ask about skills or projects..." class="flex-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <button type="submit" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span data-design-text-token="label-lg">Ask</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Mobile Credentials & Skills -->
+      <section class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">CREDENTIALS</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Education &amp; Strengths</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">B.Tech (2nd Year)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Google &amp; Microsoft Team Member</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary tabular-nums">ACTIVE</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Bhashyam IIT JEE Jr. College</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Intermediate (MPC)</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">2025</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Bhashyam High School, Guntur</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">SSC</p>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">2023</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+          <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Analytical Thinking</span>
+          <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">Public Speaking</span>
+          <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">English • Hindi • Telugu</span>
+        </div>
+      </section>
+
+      <!-- Mobile Need Any Help? Mail Box -->
+      <section id="help-box" aria-labelledby="help-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">DIRECT MESSAGE</span>
+          <h2 id="help-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Need Any Help? Text Me to Mail</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Questions about my projects or want to connect? Send a message straight to my mail.</p>
+        </div>
+
+        <form onsubmit="sendHelpMail(event)" class="flex flex-col gap-gutter-sm">
+          <input id="help-name" type="text" required aria-label="Your Name" placeholder="Your name" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <input id="help-subject" type="text" required aria-label="Topic" placeholder="Topic (e.g. Project inquiry)" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <textarea id="help-message" rows="3" required aria-label="Message" placeholder="Write your message for Shaik Sameer..." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0"></textarea>
+          <span id="help-status" data-design-text-token="body-md" class="font-body text-body-md text-light-secondary" aria-live="polite"></span>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Send to Sameer&#39;s Mail</span>
+          </button>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Get in touch</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">sameersk7455@gmail.com • +91 88868 39356</p>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="mailto:sameersk7455@gmail.com" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg">Email</span>
+        </a>
+        <a href="tel:+918886839356" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-lg">Call</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Mobile Case Study Modal -->
+    <div id="project-modal" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/50 flex items-end justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl w-full p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span id="modal-tag" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">SOLO PROJECT</span>
+            <h3 id="modal-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Project Title</h3>
+          </div>
+          <button type="button" onclick="closeModal()" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+        <div class="bg-light-surface-container-low rounded-md p-gutter-sm">
+          <p id="modal-highlight" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></p>
+        </div>
+        <button type="button" onclick="closeModal()" class="w-full py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">Done</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="copy-toast" hidden class="fixed bottom-4 left-4 right-4 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-gutter-sm rounded-full shadow-md flex items-center justify-center gap-gutter-xs">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+      <span data-design-text-token="label-lg" class="font-body text-label-lg">Copied sameersk7455@gmail.com</span>
+    </div>
+
+  </div>
+
+  <script>
+    const projectDetails = {
+      path: {
+        tag: 'ALGORITHMS • VISUALIZER',
+        title: 'Shortest Path Navigator',
+        desc: 'Interactive route-finding tool visualizing Dijkstra and A* traversal across weighted grids with obstacle walls.',
+        highlight: 'Compares visited node count and path cost in real time.'
+      },
+      expense: {
+        tag: 'PRODUCTIVITY • FINANCE',
+        title: 'Expense Tracker',
+        desc: 'Local-first daily spend logger with category budgets and monthly breakdowns.',
+        highlight: 'Zero-latency local persistence with clean category summaries.'
+      },
+      converter: {
+        tag: 'UTILITIES • CONVERSION',
+        title: 'Anything Converter',
+        desc: 'Unified converter for units, currencies, number bases, and structured text formats.',
+        highlight: 'Instant bi-directional updates with copy-ready outputs.'
+      }
+    };
+
+    function filterProjects(category) {
+      document.querySelectorAll('.project-card').forEach(card => {
+        const match = category === 'all' || card.dataset.category === category;
+        card.hidden = !match;
+      });
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        const active = chip.dataset.filter === category;
+        chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+        chip.className = active
+          ? 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm'
+          : 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm';
+      });
+    }
+
+    function openModal(key) {
+      const data = projectDetails[key];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+      document.getElementById('modal-highlight').textContent = data.highlight;
+      document.getElementById('project-modal').hidden = false;
+    }
+
+    function closeModal() {
+      document.getElementById('project-modal').hidden = true;
+    }
+
+    function copyEmail() {
+      try {
+        if (navigator.clipboard) navigator.clipboard.writeText('sameersk7455@gmail.com');
+      } catch (e) {}
+      const toast = document.getElementById('copy-toast');
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 2400);
+    }
+
+    function sendHelpMail(event) {
+      event.preventDefault();
+      const name = document.getElementById('help-name').value.trim();
+      const topic = document.getElementById('help-subject').value.trim();
+      const msg = document.getElementById('help-message').value.trim();
+      const subject = encodeURIComponent(`[Portfolio Help] ${topic} — from ${name}`);
+      const body = encodeURIComponent(`Hi Shaik Sameer,\n\n${msg}\n\nFrom: ${name}`);
+      window.location.href = `mailto:sameersk7455@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('help-status').textContent = 'Opening your mail app to send to sameersk7455@gmail.com...';
+    }
+
+    const copilotResponses = {
+      summary: {
+        label: 'COPILOT • SDE INTERN FIT',
+        text: 'Strong 2nd-year B.Tech candidate: ships solo tools (Shortest Path Navigator, Expense Tracker, Anything Converter), active in Google & Microsoft teams, fluent in English, Hindi, and Telugu.'
+      },
+      path: {
+        label: 'COPILOT • SHORTEST PATH',
+        text: 'Implements Dijkstra and A* on interactive weighted grids with obstacle walls and live visited-node metrics.'
+      },
+      ai: {
+        label: 'COPILOT • AI WORKFLOW',
+        text: 'Uses AI-assisted heuristic tuning, smart spend categorization, and natural-language unit/format parsing to ship faster as a solo builder.'
+      },
+      invite: {
+        label: 'COPILOT • INTERVIEW DRAFT',
+        text: 'Hi Shaik Sameer, we reviewed your solo builds and would love to schedule a quick 20-minute intro chat this week.'
+      }
+    };
+
+    function askCopilot(key) {
+      const entry = copilotResponses[key] || copilotResponses.summary;
+      document.getElementById('ai-prompt-label').textContent = entry.label;
+      document.getElementById('ai-response').textContent = entry.text;
+    }
+
+    function askCustomCopilot(event) {
+      event.preventDefault();
+      const input = document.getElementById('ai-custom-input');
+      const q = input.value.trim().toLowerCase();
+      if (!q) return;
+      if (q.includes('path') || q.includes('algo')) askCopilot('path');
+      else if (q.includes('ai') || q.includes('smart')) askCopilot('ai');
+      else if (q.includes('mail') || q.includes('hire') || q.includes('interview')) askCopilot('invite');
+      else {
+        document.getElementById('ai-prompt-label').textContent = 'COPILOT • CUSTOM QUERY';
+        document.getElementById('ai-response').textContent =
+          'Shaik Sameer (B.Tech 2nd Year, Guntur) is open for internships. Reach him at sameersk7455@gmail.com or +91 88868 39356.';
+      }
+      input.value = '';
+    }
+
+    function draftMailFromAI() {
+      const text = document.getElementById('ai-response').textContent.trim();
+      document.getElementById('help-subject').value = 'Portfolio Inquiry — Shaik Sameer';
+      document.getElementById('help-message').value = text;
+      document.getElementById('help-box').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+
+</body></html>
